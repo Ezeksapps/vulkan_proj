@@ -1,0 +1,31 @@
+TODOLIST:
+
+VULKAN RENDERER CODE:
+--------------------------------
+
+FIX BUG: device candidates array not re-sorted to match scores array
+
+separate transfer queue?
+
+Add matrix ops for camera
+
+surface needs to be properly handled
+
+maxFramesInFlight arguments to functions are now redundant, replace w/ the constant
+swap texture in Entity for index in texture array, likewise for vertex buffer
+
+AUDIO PLAYBACK CODE:
+----------------------------------
+
+add functions to handle audio playback on Windows (WASAPI)
+add functions to handle audio playback on Android
+
+GAME CODE:
+-----------------------------------
+
+switch readAsset to return uint8_t
+
+cleanup not done properly
+
+fix/adjust coord system
+why is game suddenly CPU-heavy?
